@@ -1,0 +1,38 @@
+{
+  "nombre": "Consola",
+  "autor": "YouClips",
+  "descripcion": "Esquinas cuadradas, bordes gruesos y todo más compacto.",
+  "tipografia": {
+    "familia": "\"Consolas\", \"Cascadia Mono\", monospace",
+    "tamano_base": 12
+  },
+  "geometria": {
+    "radio_tarjeta": 0,
+    "radio_boton": 0,
+    "radio_input": 0,
+    "radio_chico": 2,
+    "grosor_borde": 2,
+    "grosor_acento": 6,
+    "margen_tarjeta": 8,
+    "espaciado": 5,
+    "padding_boton_v": 5,
+    "padding_boton_h": 10,
+    "padding_grande_v": 8,
+    "padding_grande_h": 16,
+    "padding_input_v": 4,
+    "padding_input_h": 8,
+    "padding_pestana_v": 9,
+    "padding_pestana_h": 6,
+    "ancho_pestana": 120,
+    "alto_barra": 28,
+    "alto_slider": 3,
+    "perilla_slider": 12,
+    "ancho_scrollbar": 5,
+    "lado_casilla": 14
+  },
+  "colores": {
+    "border": "rgba(120,220,160,0.35)",
+    "border_input": "rgba(120,220,160,0.45)",
+    "accent_primary": "#3fbf7f"
+  }
+}

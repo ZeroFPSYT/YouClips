@@ -1,0 +1,13 @@
+{
+  "nombre": "Dragón",
+  "autor": "Zero",
+  "descripcion": "El dragón enroscado en las cuatro esferas. Se pone rojo mientras YouClips edita o sube.",
+  "arte": {"normal": "normal.png", "trabajando": "trabajando.png"},
+  "esferas": {
+    "centro":    [374.6, 355.0, 140.0],
+    "arriba_der": [630.0, 186.5, 88.7],
+    "abajo_izq":  [156.8, 536.4, 87.8],
+    "abajo_der":  [622.4, 557.0, 90.6]
+  },
+  "anchos": {"Pequeño": 180, "Mediano": 240, "Grande": 300}
+}

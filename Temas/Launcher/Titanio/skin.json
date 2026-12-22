@@ -1,0 +1,92 @@
+{
+  "nombre": "Titanio",
+  "autor": "Zero",
+  "descripcion": "Carbón y oro, con bandas anchas y esquinas casi rectas.",
+  "tipografia": {
+    "familia": "\"Segoe UI\", Arial, sans-serif",
+    "tamano_base": 12
+  },
+  "colores": {
+    "bg_primary": "#232323",
+    "bg_secondary": "#2d2d2d",
+    "bg_barra": "#1f1f1f",
+    "bg_tertiary": "#4a4a4a",
+    "bg_input": "#262626",
+    "bg_console": "#1a1a1a",
+    "card_bg": "#2d2d2d",
+
+    "text_primary": "#f0f0f0",
+    "text_secondary": "#9f9f9f",
+    "text_on_accent": "#1e1e1e",
+    "console_text": "#b8b8b8",
+
+    "accent_primary": "#d9c955",
+    "accent_ok": "#7a9a3c",
+    "accent_danger": "#b4503c",
+    "accent_warn": "#d9c955",
+    "accent_alt": "#8a7fb0",
+
+    "primary_hover": "#e8dc74",
+    "primary_pressed": "#bfae42",
+    "ok_hover": "#8fb249",
+    "danger_hover": "#cc6149",
+    "alt_hover": "#9e93c4",
+    "warn_soft": "rgba(217,201,85,0.14)",
+
+    "border": "rgba(255,255,255,0.06)",
+    "border_input": "rgba(255,255,255,0.14)",
+    "hover": "#3a3a3a",
+    "btn_secondary_bg": "#373737",
+    "btn_secondary_border": "rgba(255,255,255,0.16)",
+    "segmented_inactive": "#373737",
+    "tab_active_border": "#d9c955",
+
+    "slider_handle": "#d9c955",
+    "scrollbar_bg": "#232323",
+    "scrollbar_handle": "#4a4a4a",
+
+    "table_bg": "#232323",
+    "table_header_bg": "#2d2d2d",
+    "table_grid": "rgba(255,255,255,0.07)",
+    "row_ok": "#c9d9a0",
+    "row_fail": "#e8b5a8",
+
+    "stat_ok": "#8fb249",
+    "stat_info": "#d9c955",
+    "stat_warn": "#d99a3c",
+
+    "serie_1": "#9d8f34",
+    "serie_2": "#c2568f",
+    "serie_3": "#4a8fd4",
+
+    "cal_vacio": "#333333",
+    "cal_1": "#6b6130",
+    "cal_2": "#96893c",
+    "cal_3": "#c2b349",
+    "cal_4": "#f0de63"
+  },
+  "geometria": {
+    "radio_tarjeta": 3,
+    "radio_boton": 3,
+    "radio_input": 3,
+    "radio_chico": 2,
+    "grosor_borde": 0,
+    "grosor_acento": 3,
+    "margen_tarjeta": 18,
+    "espaciado": 6,
+    "padding_boton_v": 10,
+    "padding_boton_h": 20,
+    "padding_grande_v": 13,
+    "padding_grande_h": 28,
+    "padding_input_v": 7,
+    "padding_input_h": 11,
+    "padding_pestana_v": 13,
+    "padding_pestana_h": 12,
+    "ancho_pestana": 110,
+    "alto_barra": 34,
+    "alto_slider": 4,
+    "perilla_slider": 16,
+    "ancho_scrollbar": 6,
+    "lado_casilla": 16
+  }
+}

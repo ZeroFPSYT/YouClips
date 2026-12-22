@@ -1,0 +1,2 @@
+# cmd.exe falla con saltos solo LF en los .bat (los goto no encuentran la etiqueta).
+*.bat text eol=crlf

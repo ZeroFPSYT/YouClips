@@ -1,0 +1,98 @@
+# ============================================================
+#  YouClips — .gitignore
+# ============================================================
+
+# --- Tus datos viven en Documentos\YouClips (shared/paths.py). Lo de abajo
+# es por si quedó algo de antes del 10/10 en la carpeta del programa. ---
+/config.json
+
+# --- CLAVES Y CREDENCIALES — nunca deben salir de tu PC ---
+.env
+.env.*
+*.env
+PerfilBot/
+
+# --- Videos y material pesado ---
+ClipsVerticales/
+Procesados/
+Subidos/
+Prueba/
+Temp/
+Musica/
+Papelera/
+Memes/
+Presets/
+Multiclips/
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+!launcher/sonidos/*.wav
+*.m4a
+
+# --- Binarios externos ---
+ffmpeg.exe
+ffprobe.exe
+chromedriver.exe
+
+# --- Estado local: distinto en cada PC, genera conflictos ---
+history.json
+stats_log.json
+seo_tendencias.json
+contexto_juego.json
+widget_state.json
+widget_cmd.json
+widget_event.json
+widget_pos.json
+widget_error.log
+logs/
+*.log
+
+# --- Archivos que el bot genera por cada clip ---
+*_METADATA.txt
+*_UPLOAD_DECISION.json
+*_RENDER_INFO.json
+*_UPLOAD_STATUS.json
+*_POSTERGADO.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# --- Código reemplazado y residuos ---
+_legacy/
+_login_tiktok.py
+*.bak
+*.backup
+*.tmp
+
+# --- Editores y sistema ---
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+New folder/
+hot_reload.py
+launcheractual.png
+
+# Lo que trae la analitica de YouTube: es de tu canal, no del repo.
+analitica.json
+
+# Lo que el SEO aprendió de cómo funcionan las plataformas: lo aprobaste vos.
+seo_plataformas.json
+claves_estado.json
+sombra.json
+juez.json
+# Qué .exe es qué juego y qué hubo abierto en la PC del juego.
+juegos_exe.json
+historial_juegos.json
+
+# --- El acceso directo que crea INSTALAR.bat (lleva rutas de cada PC) ---
+YouClips.lnk

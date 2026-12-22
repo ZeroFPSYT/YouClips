@@ -1,0 +1,92 @@
+{
+  "nombre": "Dragón",
+  "geometria": {
+    "alto_barra": 48,
+    "grosor_borde": 0,
+    "radio_tarjeta": 0,
+    "radio_boton": 0,
+    "radio_input": 0,
+    "padding_pestana_v": 22,
+    "padding_pestana_h": 26,
+    "ancho_pestana": 120,
+    "lado_icono_pestana": 0,
+    "grosor_acento": 0,
+    "ancho_boton_ventana": 42,
+    "alto_boton_ventana": 30,
+    "margen_derecho_barra": 18,
+    "espacio_botones_ventana": 10,
+    "margen_titulo": 18,
+    "tamano_titulo": 15,
+    "alto_franja_arte": 88
+  },
+  "banderas": {
+    "pestanas_estiradas": false,
+    "titulo_en_el_arte": false
+  },
+  "colores": {
+    "bg_primary": "#060b12",
+    "bg_secondary": "#0e1722",
+    "bg_barra": "rgba(0,0,0,0)",
+    "card_bg": "#0e1722",
+    "bg_console": "#070d14",
+    "bg_input": "#070d14",
+    "bg_tertiary": "#16222f",
+    "segmented_inactive": "#0e1722",
+    "btn_secondary_bg": "#16222f",
+    "border": "rgba(60,150,220,0.25)",
+    "border_input": "rgba(60,150,220,0.30)",
+    "hover": "rgba(90,170,240,0.14)",
+    "accent_primary": "#1e9bff",
+    "accent_ok": "#16a34a",
+    "accent_danger": "#dc2626",
+    "text_primary": "#eaf4ff",
+    "text_secondary": "#8fa9c4",
+    "text_on_accent": "#04131f",
+    "console_text": "#9fb6cc",
+    "tab_active_border": "#1e9bff"
+  },
+  "imagenes": {
+    "fondo_ventana": {
+      "archivo": "fondo.png",
+      "modo": "estirar"
+    }
+  },
+  "franja": {
+    "base": [1391, 1131],
+    "solapas": {
+      "control": [14, 142, 160, 34],
+      "ajustes": [174, 142, 160, 34],
+      "produccion": [339, 142, 170, 34],
+      "apariencia": [556, 142, 170, 34]
+    },
+    "botones": {
+      "minimizar": [1208, 5, 100, 40],
+      "cerrar": [1315, 5, 72, 40]
+    }
+  },
+  "plantilla": {
+    "control": {
+      "base": [1391, 1131],
+      "controles": {
+        "juego_entrada": [36, 270, 845, 48],
+        "juego_categoria": [897, 270, 222, 48],
+        "btn_fijar": [1152, 270, 208, 48],
+        "upload_mode": [30, 409, 616, 62],
+        "frecuencia_subida": [695, 412, 300, 55],
+        "lbl_hoy": [1120, 412, 237, 55],
+        "btn_iniciar": [40, 506, 655, 66],
+        "btn_detener": [715, 506, 650, 66],
+        "estado_punto": [88, 608, 26, 30],
+        "estado_etapa": [120, 606, 380, 36],
+        "estado_video": [44, 661, 700, 38],
+        "estado_detalle": [44, 701, 700, 26],
+        "estado_pie": [44, 722, 185, 26],
+        "estado_cuenta": [234, 716, 170, 34],
+        "cola_lista": [812, 662, 545, 86],
+        "consola": [42, 842, 1300, 190]
+      }
+    }
+  },
+  "autor": "Zero",
+  "descripcion": "La pantalla CONTROL es un dibujo entero del dragón, con los botones apoyados encima."
+}

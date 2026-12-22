@@ -1,0 +1,64 @@
+LICENCIAS DE TERCEROS
+=====================
+
+YouClips es gratis. Usa estos programas, cada uno de sus autores y con su
+propia licencia. Lo que dice la tabla es lo mismo que muestra
+AJUSTES → SISTEMA → «Acerca de YouClips…».
+
+- Python
+    Para qué lo usa YouClips: el lenguaje
+    Licencia: PSF License
+    Dónde leerla: https://docs.python.org/3/license.html
+- Qt for Python (PySide6)
+    Para qué lo usa YouClips: la ventana y el widget
+    Licencia: LGPL v3
+    Dónde leerla: https://www.gnu.org/licenses/lgpl-3.0.html
+- FFmpeg (con x264)
+    Para qué lo usa YouClips: el render de los clips
+    Licencia: GPL v3
+    Dónde leerla: https://www.gnu.org/licenses/gpl-3.0.html
+- VLC (libVLC)
+    Para qué lo usa YouClips: el video del preview
+    Licencia: LGPL v2.1
+    Dónde leerla: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+- python-vlc
+    Para qué lo usa YouClips: el puente con VLC
+    Licencia: LGPL v2.1
+    Dónde leerla: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+- Selenium
+    Para qué lo usa YouClips: la subida a TikTok
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- Google API Client
+    Para qué lo usa YouClips: la subida a YouTube
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- google-auth, google-auth-oauthlib
+    Para qué lo usa YouClips: la autorización de YouTube
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- watchdog
+    Para qué lo usa YouClips: ver los clips nuevos
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- requests
+    Para qué lo usa YouClips: hablar con las IA
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- websocket-client
+    Para qué lo usa YouClips: hablar con OBS
+    Licencia: Apache 2.0
+    Dónde leerla: https://www.apache.org/licenses/LICENSE-2.0
+- truststore
+    Para qué lo usa YouClips: HTTPS con antivirus que revisan conexiones
+    Licencia: MIT
+    Dónde leerla: https://opensource.org/license/mit
+- psutil
+    Para qué lo usa YouClips: el modo gamer
+    Licencia: BSD 3-Clause
+    Dónde leerla: https://opensource.org/license/bsd-3-clause
+- Send2Trash
+    Para qué lo usa YouClips: borrar a la papelera
+    Licencia: BSD 3-Clause
+    Dónde leerla: https://opensource.org/license/bsd-3-clause
+
