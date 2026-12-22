@@ -214,6 +214,6 @@ tienen [sus propias licencias](LICENCIAS.txt).
 <div align="center">
 <br>
 
-Creado por **Zero** · [Canal de YouTube](https://www.youtube.com/@Zero_FPSYT)
+Creado por **Zero**, con la ayuda de [Claude](https://claude.com/claude-code) · [Canal de YouTube](https://www.youtube.com/@Zero_FPSYT)
 
 </div>
